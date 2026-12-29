@@ -1,0 +1,14 @@
+{
+  "n_requests": 6000,
+  "n_instances": 4,
+  "best_w_low": 1.0,
+  "p90_best_low": 0.342,
+  "p90_w1_low": 0.342,
+  "best_w_mid": 2.0,
+  "p90_best_mid": 0.421,
+  "p90_w1_mid": 0.501,
+  "best_w_high": 4.0,
+  "p90_best_high": 1.39,
+  "p90_w1_high": 16.34,
+  "qshare_w1_high": 0.983
+}
